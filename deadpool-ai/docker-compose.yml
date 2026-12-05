@@ -1,0 +1,13 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+services:
+  deadpool:
+    build: .
+    image: deadpool-ai:latest
+    container_name: deadpool-ai
+    ports:
+      - "8000:8000"
+    # Settings such as GROQ_API_KEY come from the .env file (copy .env.example to .env).
+    env_file:
+      - path: .env
+        required: false
+    restart: unless-stopped

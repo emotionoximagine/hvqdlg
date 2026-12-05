@@ -1,0 +1,302 @@
+{
+  "kpis": {
+    "startups": 24999,
+    "distress_rate": 11.6,
+    "closure_rate": 20.3,
+    "fire_sale_rate": 4.6,
+    "median_runway": 10.6,
+    "web3_distress_rate": 73.2
+  },
+  "by_domain": [
+    {
+      "label": "Web3/Crypto",
+      "startups": 2047,
+      "distress": 73.2,
+      "closed": 48.1
+    },
+    {
+      "label": "Cybersecurity",
+      "startups": 2466,
+      "distress": 7.8,
+      "closed": 19.1
+    },
+    {
+      "label": "EdTech",
+      "startups": 1234,
+      "distress": 7.5,
+      "closed": 17.9
+    },
+    {
+      "label": "ClimateTech",
+      "startups": 2507,
+      "distress": 7.1,
+      "closed": 17.7
+    },
+    {
+      "label": "Robotics",
+      "startups": 2468,
+      "distress": 6.9,
+      "closed": 18.2
+    },
+    {
+      "label": "HealthTech",
+      "startups": 3759,
+      "distress": 6.9,
+      "closed": 18.6
+    },
+    {
+      "label": "FinTech",
+      "startups": 3060,
+      "distress": 6.4,
+      "closed": 17.7
+    },
+    {
+      "label": "Autonomous Vehicles",
+      "startups": 1248,
+      "distress": 5.9,
+      "closed": 17.4
+    },
+    {
+      "label": "SpaceTech",
+      "startups": 1252,
+      "distress": 5.5,
+      "closed": 17.3
+    },
+    {
+      "label": "Generative AI",
+      "startups": 4958,
+      "distress": 3.3,
+      "closed": 17.0
+    }
+  ],
+  "by_stage": [
+    {
+      "label": "Seed",
+      "startups": 8858,
+      "distress": 15.5,
+      "closed": 22.2
+    },
+    {
+      "label": "Series A",
+      "startups": 6154,
+      "distress": 11.6,
+      "closed": 20.8
+    },
+    {
+      "label": "Series B",
+      "startups": 5014,
+      "distress": 9.0,
+      "closed": 19.4
+    },
+    {
+      "label": "Series C+",
+      "startups": 2996,
+      "distress": 7.5,
+      "closed": 18.4
+    },
+    {
+      "label": "Pre-IPO",
+      "startups": 1257,
+      "distress": 6.6,
+      "closed": 16.0
+    },
+    {
+      "label": "Post-IPO",
+      "startups": 720,
+      "distress": 7.2,
+      "closed": 17.1
+    }
+  ],
+  "by_tier": [
+    {
+      "label": "Bootstrapped",
+      "startups": 1175,
+      "distress": 16.0,
+      "closed": 24.1
+    },
+    {
+      "label": "Tier 2 (Mid-size VC)",
+      "startups": 7477,
+      "distress": 11.6,
+      "closed": 20.9
+    },
+    {
+      "label": "Tier 3 (Angel/Seed)",
+      "startups": 9964,
+      "distress": 11.4,
+      "closed": 20.0
+    },
+    {
+      "label": "Corporate VC (e.g. Google Ventures)",
+      "startups": 3839,
+      "distress": 11.3,
+      "closed": 19.9
+    },
+    {
+      "label": "Tier 1 (e.g. Sequoia, a16z)",
+      "startups": 2544,
+      "distress": 10.5,
+      "closed": 18.9
+    }
+  ],
+  "runway_bands": [
+    {
+      "label": "0-3",
+      "other": 9.8,
+      "web3": 89.3
+    },
+    {
+      "label": "3-6",
+      "other": 10.8,
+      "web3": 87.1
+    },
+    {
+      "label": "6-9",
+      "other": 11.0,
+      "web3": 93.1
+    },
+    {
+      "label": "9-12",
+      "other": 12.8,
+      "web3": 94.2
+    },
+    {
+      "label": "12-15",
+      "other": 0.2,
+      "web3": 62.1
+    },
+    {
+      "label": "15-20",
+      "other": 0.1,
+      "web3": 57.1
+    },
+    {
+      "label": "20+",
+      "other": 0.0,
+      "web3": 41.9
+    }
+  ],
+  "outcomes": {
+    "order": [
+      "Independent",
+      "Acquired",
+      "IPO",
+      "Acquired (Fire Sale)",
+      "Closed"
+    ],
+    "groups": {
+      "Not distressed": {
+        "Independent": 69.9,
+        "Acquired": 11.9,
+        "IPO": 3.1,
+        "Acquired (Fire Sale)": 0.0,
+        "Closed": 15.1
+      },
+      "Severely distressed": {
+        "Independent": 0.0,
+        "Acquired": 0.0,
+        "IPO": 0.0,
+        "Acquired (Fire Sale)": 39.5,
+        "Closed": 60.5
+      }
+    }
+  },
+  "model": {
+    "test_startups": 6250,
+    "pr_auc": 0.644,
+    "roc_auc": 0.875,
+    "brier": 0.065,
+    "brier_baseline": 0.107,
+    "risk_levels": [
+      {
+        "level": "Low",
+        "share": 56.0,
+        "distress_rate": 2.6,
+        "share_of_distress": 12.0,
+        "closure_rate": 15.8
+      },
+      {
+        "level": "Medium",
+        "share": 36.7,
+        "distress_rate": 13.3,
+        "share_of_distress": 40.1,
+        "closure_rate": 22.2
+      },
+      {
+        "level": "High",
+        "share": 7.3,
+        "distress_rate": 80.3,
+        "share_of_distress": 47.9,
+        "closure_rate": 46.1
+      }
+    ],
+    "alert_rules": [
+      {
+        "rule": "Medium + High",
+        "flagged": 44.0,
+        "recall": 0.88,
+        "precision": 0.244
+      },
+      {
+        "rule": "High only",
+        "flagged": 7.3,
+        "recall": 0.479,
+        "precision": 0.803
+      }
+    ],
+    "benchmark": [
+      {
+        "model": "HistGradientBoosting",
+        "roc_auc": 0.88,
+        "pr_auc": 0.633
+      },
+      {
+        "model": "LightGBM",
+        "roc_auc": 0.878,
+        "pr_auc": 0.628
+      },
+      {
+        "model": "XGBoost",
+        "roc_auc": 0.877,
+        "pr_auc": 0.628
+      },
+      {
+        "model": "Random Forest",
+        "roc_auc": 0.875,
+        "pr_auc": 0.619
+      },
+      {
+        "model": "Decision Tree",
+        "roc_auc": 0.874,
+        "pr_auc": 0.574
+      },
+      {
+        "model": "Logistic Regression",
+        "roc_auc": 0.859,
+        "pr_auc": 0.588
+      }
+    ],
+    "drivers": [
+      {
+        "feature": "Web3/Crypto domain",
+        "importance": 0.5
+      },
+      {
+        "feature": "Runway (months)",
+        "importance": 0.071
+      },
+      {
+        "feature": "Monthly burn",
+        "importance": 0.024
+      },
+      {
+        "feature": "Funding per employee",
+        "importance": 0.013
+      },
+      {
+        "feature": "Company age",
+        "importance": 0.006
+      }
+    ]
+  }
+}

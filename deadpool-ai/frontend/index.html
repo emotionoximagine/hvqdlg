@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deadpool AI: see the cliff before your startup reaches it</title>
+  <meta name="description" content="Deadpool AI estimates a startup's chance of severe distress, shows what changes it, and explains it in plain language.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="preload" href="fonts/syne-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container">
+      <a class="brand" href="/" aria-label="Deadpool AI home">
+        <img class="mark" src="assets/mark-cobalt-sm.png" alt="" width="48" height="24">
+        <img class="word" src="assets/wordmark-cobalt-sm.png" alt="Deadpool AI" width="164" height="14">
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#cliff">The 12-month line</a>
+        <a href="#platform">Platform</a>
+        <a href="#evidence">Evidence</a>
+        <a class="btn btn-primary" href="/app#/assess">Launch platform</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div>
+          <h1>See the cliff before your startup reaches it.</h1>
+          <p class="lead">Deadpool AI estimates the chance of severe distress from your funding, burn and runway, shows what would change it, and explains the result in plain language.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="/app#/assess">Assess your startup
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn-ghost" href="/app#/dashboard">Explore the data</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <img src="assets/mark-cobalt.png" alt="" width="1000" height="498">
+          <div class="readout">
+            <div class="row"><span class="big">11%</span><span class="tag">Medium risk</span></div>
+            <div class="lbl">Estimated chance of severe distress</div>
+            <div class="mini-runway"><span></span><b></b></div>
+            <small>Runway 7 months. The line marks 12.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="metrics" aria-label="Key figures">
+      <div class="container">
+        <div class="metric reveal"><div class="num">24,999</div><div class="cap">startups analysed, 2020 to 2026</div></div>
+        <div class="metric reveal"><div class="num">0.875</div><div class="cap">ROC-AUC on 6,250 startups the model never saw</div></div>
+        <div class="metric reveal"><div class="num">88%</div><div class="cap">of severe-distress cases caught, flagging 44% of startups</div></div>
+        <div class="metric reveal"><div class="num">61%</div><div class="cap">of severely distressed startups ended up closing</div></div>
+      </div>
+    </section>
+
+    <section id="cliff" class="section light">
+      <div class="container cliff">
+        <div class="reveal">
+          <h2>One line decides most outcomes.</h2>
+          <p class="intro">Outside Web3, startups with at least 12 months of runway were almost never severely distressed. Below the line, about one in nine were. Deadpool AI shows where you stand against it, and what it would take to cross it.</p>
+          <div class="facts">
+            <div class="hot"><strong>10.7%</strong><span>distressed with under 12 months of runway</span></div>
+            <div><strong>0.1%</strong><span>distressed with 12 months or more</span></div>
+          </div>
+        </div>
+        <div class="chart-box reveal"><canvas id="cliff-chart" aria-label="Severe distress rate by runway band"></canvas></div>
+      </div>
+    </section>
+
+    <section id="platform" class="section">
+      <div class="container">
+        <h2 class="reveal">Four tools, one assessment.</h2>
+        <p class="intro reveal">Enter your numbers once. Everything else builds on them.</p>
+        <div class="rows">
+          <a class="row-link reveal" href="/app#/assess"><h3>Risk assessment</h3><p>The chance of severe distress and of closing, the main drivers, and what to fix first. In about a second.</p>
+            <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+          <a class="row-link reveal" href="/app#/scenarios"><h3>Scenarios and forecast</h3><p>A 12-month projection if nothing changes, and what cutting burn or raising capital would do to your risk.</p>
+            <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+          <a class="row-link reveal" href="/app#/advisor"><h3>AI advisor</h3><p>A language model turns the numbers into a prioritised plan and an outlook, and answers your follow-up questions. It only uses figures from the model.</p>
+            <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+          <a class="row-link reveal" href="/app#/dashboard"><h3>Market dashboard</h3><p>Distress rates by domain, stage and runway, what happened to distressed startups, and how well the model performs.</p>
+            <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section light" id="how">
+      <div class="container">
+        <h2 class="reveal">How it works</h2>
+        <div class="steps3">
+          <div class="step3 reveal"><h3>You describe the startup</h3><p>Funding, burn, runway, team size and a few company details. Layoffs are used for an alert and a profile, never for the risk score.</p></div>
+          <div class="step3 reveal"><h3>A model estimates distress</h3><p>A gradient-boosted model, trained on 18,749 startups and calibrated so that 30% means about 30%, predicts severe distress: more than half of staff laid off.</p></div>
+          <div class="step3 reveal"><h3>Rules and AI explain it</h3><p>Simple rules name the drivers. The advisor turns them, plus the scenario numbers, into advice. It never invents figures.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="evidence" class="section">
+      <div class="container">
+        <h2 class="reveal">Built on evidence, honest about limits.</h2>
+        <div class="evidence">
+          <div class="reveal">
+            <div class="stat-list">
+              <div><strong>0.875</strong><span>ROC-AUC on a held-out test set of 6,250 startups</span></div>
+              <div><strong>0.065</strong><span>Brier score, against 0.107 for always guessing the average</span></div>
+              <div><strong>80%</strong><span>of startups rated High risk were in fact severely distressed</span></div>
+            </div>
+          </div>
+          <div class="limits reveal">
+            <ul>
+              <li>The estimates come from one dataset of 25,000 startups. Some patterns are unusually clean, so real-world results can differ.</li>
+              <li>The model knows nothing about your product, team or customers.</li>
+              <li>Whether a distressed startup closes or is sold cannot be predicted from this data. Deadpool AI reports average rates.</li>
+              <li>Recommendations are general guidance, not financial advice.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container">
+        <h2>Check your runway line.</h2>
+        <a class="btn btn-dark" href="/app#/assess">Launch platform
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div>
+        <a class="brand" href="/" aria-label="Deadpool AI home"><img class="mark" src="assets/mark-cobalt-sm.png" alt="" width="56" height="28"><img class="word" src="assets/wordmark-cobalt-sm.png" alt="Deadpool AI" width="164" height="14"></a>
+        <p>Deadpool AI is a machine learning course project. Estimates describe patterns in one dataset and are not financial advice.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="/app#/assess">Platform</a>
+        <a href="/app#/method">Method</a>
+        <a href="/api/docs">API docs</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="vendor/chart.umd.min.js"></script>
+  <script type="module" src="js/landing.js"></script>
+</body>
+</html>
